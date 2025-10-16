@@ -25,7 +25,7 @@ import Search from './pages/Search'
 import getAllNotifications from './hooks/getAllNotifications'
 import Notifications from './pages/Notifications'
 import { setNotificationData } from './redux/userSlice'
-export const serverUrl="https://vybe-social-media-backend-9c6r.onrender.com"
+export const serverUrl="https://vybe-backend-w24k.onrender.com"
 function App() {
    getCurrentUser()
    getSuggestedUsers()
